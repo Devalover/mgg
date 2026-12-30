@@ -1,0 +1,6 @@
+cd C:\Dev\mcgrabergoat
+
+rmdir /s /q build
+
+cmake --preset x64-release
+cmake --build --preset x64-release
